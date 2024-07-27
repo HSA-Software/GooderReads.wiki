@@ -47,3 +47,5 @@ Anything and everything people might want the app to do
 - ML.NET to generate books data
 - Book database APIs: https://www.vinzius.com/post/free-and-paid-api-isbn/
 - GraphQL
+- HATEOAS REST API
+- GOLang
