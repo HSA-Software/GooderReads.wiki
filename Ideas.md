@@ -5,6 +5,6 @@ Features
 
 ### Non functionals
 
-### Tech decisions
-
-### MAUI android APP
+### Tech ideas
+- MAUI android APP
+- Aspire
