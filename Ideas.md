@@ -52,3 +52,4 @@ Anything and everything people might want the app to do
 - GitHub Actions
   - Discord PR notifier
   - CI / gated build for .NET
+- Vertical navbar
