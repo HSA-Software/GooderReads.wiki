@@ -3,6 +3,11 @@
 Anything and everything people might want the app to do
 
 ### Features
+- Viewing a book
+- Rating a book
+- Table of books
+- Search functionality
+- 
 
 ### Non functionals
 - OpenTelemetry
