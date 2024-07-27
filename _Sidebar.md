@@ -1,3 +1,2 @@
 - Research
   - [[Book-ISBN-Numbers]]
-- [[Ideas]]
