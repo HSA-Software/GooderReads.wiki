@@ -49,3 +49,6 @@ Anything and everything people might want the app to do
 - GraphQL
 - HATEOAS REST API
 - GOLang
+- GitHub Actions
+  - Discord PR notifier
+  - CI / gated build for .NET
