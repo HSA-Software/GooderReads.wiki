@@ -46,3 +46,4 @@ Anything and everything people might want the app to do
 - Aspire
 - ML.NET to generate books data
 - Book database APIs: https://www.vinzius.com/post/free-and-paid-api-isbn/
+- GraphQL
