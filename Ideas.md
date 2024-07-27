@@ -8,6 +8,7 @@ Anything and everything people might want the app to do
 - OpenTelemetry
 
 ### Tech ideas
+- Blazor
 - MAUI android APP
 - Aspire
 - ML.NET to generate books data
